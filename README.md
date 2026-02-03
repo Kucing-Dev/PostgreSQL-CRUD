@@ -4,7 +4,7 @@ A simple, production-style REST API built with **Rust**, **Actix-Web**, and **Po
 
 ---
 
-## ✨ Features
+## ✨ Features. 
 
 * RESTful API using **Actix-Web**
 * PostgreSQL database with **SQLx** connection pooling (`PgPool`)
